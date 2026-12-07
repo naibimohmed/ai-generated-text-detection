@@ -1,0 +1,40 @@
+
+# Data
+data/
+*.csv
+
+# Models
+models/
+*.keras
+*.h5
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.safetensors
+
+# Results
+results/
+outputs/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# UV / Virtual Environment
+.venv/
+venv/
+.python-version
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
